@@ -1,0 +1,19 @@
+# be
+.venv
+
+
+**/venv/**
+
+**/.DS_Store
+**/.env
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+
+# fe
+**/.npmrc
+**/node_modules/
+**/build/**
